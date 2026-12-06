@@ -1,0 +1,24 @@
+# Table tab:imagenet, B-scale row "MMC, m=4" (official FID 1.257 / FDr5 11.238; Fig. none).
+# Per-feature MMC (debiased step, exact per-feature plans), m = 4 targets and 4 repulsion atoms per noise atom,
+# post-trained from the released Priming-B-160 pretrained checkpoint, 25k updates, 8 GPUs.
+# Run:  bash scripts/train_eval.sh b160_mmc_m4
+# Research run name: b160_pairing_k4_fw (research config: b160_fast_pairing_k4_fw.yaml). Copied into the Priming clone as
+# configs/posttrain/b160_mmc_m4.yaml by setup.sh (the _base_ below is Priming's configs/posttrain/_base.yaml).
+# OmegaConf _base_ is one level deep, so the b160_fast / l160_fast overrides are repeated here.
+_base_: _base.yaml
+matching:
+  microbatch: 32
+  mae_bf16_channels_last: true
+  compile_encoders: true
+mm:
+  loss: pairing
+  step_plan: featurewise   # per-feature exact plans inside each step group (joint E-step plan selects the group)
+  plan_workers: 16         # CPU threads per rank for the 2 x 97 x 2 per-step Hungarians (64 x 4 vs 256)
+  partners: 4              # each atom: 4 matched targets and 4 matched repulsion atoms
+  refresh_every: 250       # 250 updates x 16 classes x 64 atoms x 4 = 1,024,000 positions per period
+  early_refresh: 125       # periods of 125 updates (~128 atoms per class) ...
+  early_steps: 1000        # ... during the first 1000 updates
+  chunk_size: 320          # atoms per chunk (>= ~260 atoms / 1040 targets per class per period -> one exact plan per class)
+  bank_seed: 1234
+  feature_batch: 128
+  fetch_workers: 16

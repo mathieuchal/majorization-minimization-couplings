@@ -1,0 +1,11 @@
+# GPU experiments: variance floors (variance_floor/) and stationarity gap (stationarity_gap_mnist/).
+# Environment of the paper's runs (Python 3.11, CUDA 12.4, H100 80GB).
+torch==2.6.0
+torchvision==0.21.0
+numpy==2.4.4
+scipy==1.17.1
+POT==0.9.7.post1          # --bank-emd (n_z = 16) of the gap runs
+# data preparation (prep_floor_datasets.py, prep_imagenet32.py)
+pillow==12.2.0
+pyarrow==24.0.0
+huggingface_hub==1.16.1

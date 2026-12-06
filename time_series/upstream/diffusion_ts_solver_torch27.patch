@@ -1,0 +1,22 @@
+diff --git a/engine/solver.py b/engine/solver.py
+index 2ad1ecb..17ee0f8 100644
+--- a/engine/solver.py
++++ b/engine/solver.py
+@@ -78,7 +78,7 @@ class Trainer(object):
+         if self.logger is not None and verbose:
+             self.logger.log_info('Resume from {}'.format(str(self.results_folder / f'checkpoint-{milestone}.pt')))
+         device = self.device
+-        data = torch.load(str(self.results_folder / f'checkpoint-{milestone}.pt'), map_location=device)
++        data = torch.load(str(self.results_folder / f'checkpoint-{milestone}.pt'), map_location=device, weights_only=False)
+         self.model.load_state_dict(data['model'])
+         self.step = data['step']
+         self.opt.load_state_dict(data['opt'])
+@@ -89,7 +89,7 @@ class Trainer(object):
+         if self.logger is not None and verbose:
+             self.logger.log_info('Resume from {}'.format(str(self.results_folder / f'ckpt_classfier-{milestone}.pt')))
+         device = self.device
+-        data = torch.load(str(self.results_folder / f'ckpt_classfier-{milestone}.pt'), map_location=device)
++        data = torch.load(str(self.results_folder / f'ckpt_classfier-{milestone}.pt'), map_location=device, weights_only=False)
+         self.classifier.load_state_dict(data['classifier'])
+         self.step_classifier = data['step']
+         self.milestone_classifier = milestone

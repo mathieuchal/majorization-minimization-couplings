@@ -1,0 +1,22 @@
+# Environment of every MMC / FQL run of the paper (Python 3.10.12, CUDA 12, NVIDIA RTX A6000).
+# Key packages; requirements-freeze.txt is the complete `pip freeze` of that environment.
+# The Advantage Guidance baseline uses its own environment (scripts/setup_ag.sh, from its uv.lock).
+jax[cuda12]==0.6.2
+flax==0.10.7
+optax==0.2.8
+distrax==0.1.5
+chex==0.1.90
+tensorflow-probability==0.25.0
+ml_collections==1.1.0
+absl-py==2.5.1
+numpy==1.26.4
+scipy==1.15.3        # exact assignments of the persistent pool (linear_sum_assignment)
+POT==0.9.5           # exact capacity-m plans of the behavior model's debiased step (network simplex)
+ogbench==1.1.0
+mujoco==3.16.0
+dm_control==1.0.49
+gymnasium==0.29.1
+wandb==0.30.0        # FQL's logger, run offline (WANDB_MODE=offline); results are read from the CSV files
+matplotlib==3.10.9
+moviepy==2.2.1
+tqdm==4.70.1

@@ -1,0 +1,8 @@
+# Figures, numbers, the 2D suite (fig:admissibility) and the CPU checks (tab:partners, tab:imagenet-toy).
+# Versions with which make_figures.sh regenerated the paper figures pixel-identically (Python 3.11).
+numpy==1.26.4
+scipy==1.11.4
+matplotlib==3.8.0
+torch==2.2.2
+scikit-learn==1.2.2   # two-moons target of the 2D suite
+tqdm==4.70.1          # imported by the 2D trainers

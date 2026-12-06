@@ -1,0 +1,54 @@
+{
+ "b160_priming160_sinkhorn": {
+  "research_run": "b160_ot",
+  "research_eval_dir": "final_ot"
+ },
+ "b160_mmc_m4": {
+  "research_run": "b160_pairing_k4_fw",
+  "research_eval_dir": "final_pairing_k4_fw"
+ },
+ "b160_mmc_m4_regions": {
+  "research_run": "b160_pairing_k4_fw_r4",
+  "research_eval_dir": "final_pairing_k4_fw_r4"
+ },
+ "b160_mmc_m4_shaped": {
+  "research_run": "b160_pairing_k4_fw_shaped",
+  "research_eval_dir": "final_pairing_k4_fw_shaped"
+ },
+ "b160_mmc_m4_joint": {
+  "research_run": "b160_pairing_k4",
+  "research_eval_dir": "final_pairing_k4"
+ },
+ "b160_sinkhorn_pairing_lambda1-3": {
+  "research_run": "b160_mm_w033",
+  "research_eval_dir": null
+ },
+ "b160_sinkhorn_pairing_lambda0.03": {
+  "research_run": "b160_mm_w003",
+  "research_eval_dir": "final_mm_w003"
+ },
+ "l160_priming160_sinkhorn": {
+  "research_run": "l160_ot",
+  "research_eval_dir": "final_l160_ot"
+ },
+ "l160_mmc_m2": {
+  "research_run": "l160_pairing_k2_fw",
+  "research_eval_dir": "final_l160_pairing_k2_fw"
+ },
+ "l160_mmc_m4": {
+  "research_run": "l160_pairing_k4_fw",
+  "research_eval_dir": "final_l160_pairing_k4_fw"
+ },
+ "l160_mmc_m8": {
+  "research_run": "l160_pairing_k8_fw",
+  "research_eval_dir": "final_l160_pairing_k8_fw"
+ },
+ "l160_mmc_m8_shaped": {
+  "research_run": "l160_pairing_k8_fw_shaped_noround",
+  "research_eval_dir": "final_l160_pairing_k8_fw_shaped_noround"
+ },
+ "l160_mmc_m8_shaped_lean": {
+  "research_run": "l160_pairing_k8_fw_shaped_lean",
+  "research_eval_dir": "final_l160_pairing_k8_fw_shaped_lean"
+ }
+}

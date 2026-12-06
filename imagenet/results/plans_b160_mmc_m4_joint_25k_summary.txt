@@ -1,0 +1,16 @@
+48 classes, step 25000
+scheme      attract    repel      gap vs random force energy
+random       0.4286   0.4183   0.0103     +0.0%   0.1084 +- 0.0016
+joint        0.2999   0.2852   0.0147    -30.0%   0.0872 +- 0.0010
+group_fw     0.2724   0.2595   0.0130    -36.4%   0.0807 +- 0.0010
+full_fw      0.2596   0.2467   0.0128    -39.4%   0.0779 +- 0.0009
+ot_exact     0.2817   0.2733   0.0084    -34.3%   0.2370 +- 0.0026
+ot_sink      0.2837   0.2752   0.0084    -33.8%   0.1478 +- 0.0021
+ot_sink effective targets per atom (mean over features): 5.46
+tf32 check: {'max_abs_err': 0.007312, 'mean_cost': 0.37296, 'plan_cost_fp32': 0.263993, 'plan_cost_tf32': 0.263993, 'same_partners': 1.0}
+tf32 check: {'max_abs_err': 0.007979, 'mean_cost': 0.40684, 'plan_cost_fp32': 0.292367, 'plan_cost_tf32': 0.292367, 'same_partners': 1.0}
+tf32 check: {'max_abs_err': 0.007694, 'mean_cost': 0.463698, 'plan_cost_fp32': 0.322433, 'plan_cost_tf32': 0.322433, 'same_partners': 1.0}
+tf32 check: {'max_abs_err': 0.008252, 'mean_cost': 0.443249, 'plan_cost_fp32': 0.322253, 'plan_cost_tf32': 0.322253, 'same_partners': 1.0}
+attraction cost by feature family (random / joint / group_fw / full_fw):
+  convnext             (13 features) 0.2082 / 0.1227 / 0.1052 / 0.0983
+  mae                  (84 features) 0.2204 / 0.1772 / 0.1673 / 0.1613

@@ -1,0 +1,25 @@
+# Table tab:imagenet, B-scale row "MMC, m=4, 4x4 regions" (official FID 1.232 / FDr5 10.810).
+# = b160_mmc_m4.yaml with mm.regions = 4: each spatial feature map is cut into a 4 x 4 grid, one exact per-step plan
+# per cell (838 plans per class and side instead of 97); plan_workers 24 (CPU threads only).
+# Run:  bash scripts/train_eval.sh b160_mmc_m4_regions
+# Research run name: b160_pairing_k4_fw_r4 (research config: b160_fast_pairing_k4_fw_r4.yaml). Copied into the Priming clone as
+# configs/posttrain/b160_mmc_m4_regions.yaml by setup.sh (the _base_ below is Priming's configs/posttrain/_base.yaml).
+# OmegaConf _base_ is one level deep, so the b160_fast / l160_fast overrides are repeated here.
+_base_: _base.yaml
+matching:
+  microbatch: 32
+  mae_bf16_channels_last: true
+  compile_encoders: true
+mm:
+  loss: pairing
+  step_plan: featurewise   # per-feature exact plans inside each step group (joint E-step plan selects the group)
+  plan_workers: 24         # CPU threads per rank for the 2 x 838 x 2 per-step Hungarians (64 x 4 vs 256)
+  regions: 4               # per-step plans per 4 x 4 spatial region of every feature map
+  partners: 4              # each atom: 4 matched targets and 4 matched repulsion atoms
+  refresh_every: 250       # 250 updates x 16 classes x 64 atoms x 4 = 1,024,000 positions per period
+  early_refresh: 125       # periods of 125 updates (~128 atoms per class) ...
+  early_steps: 1000        # ... during the first 1000 updates
+  chunk_size: 320          # atoms per chunk (>= ~260 atoms / 1040 targets per class per period -> one exact plan per class)
+  bank_seed: 1234
+  feature_batch: 128
+  fetch_workers: 16

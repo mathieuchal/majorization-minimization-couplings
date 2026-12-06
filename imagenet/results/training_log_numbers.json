@@ -1,0 +1,40 @@
+{
+ "sinkhorn_plan_spread_20k_25k": {
+  "effective_targets_mean": 5.434740789874109,
+  "scale0_effective_targets_mean": 2.918134686951628,
+  "scale1_effective_targets_mean": 18.927911431013705,
+  "self_effective_targets_mean": 3.0165298318196676,
+  "loss_cross": 0.2820097023617484,
+  "loss_self": 0.27433086095931764,
+  "loss_ot": 0.007678841402430734
+ },
+ "lambda0.03_last2500": {
+  "loss_pair": 0.29828689915250495,
+  "loss_ot": 0.006043060960997623
+ },
+ "lambda1-3_vs_sinkhorn_online_3750": {
+  "lambda1-3": {
+   "fid": 2.9106699921624113,
+   "IS": 335.8127136230469,
+   "precision": 0.8597400188446045,
+   "recall": 0.4666999876499176
+  },
+  "sinkhorn": {
+   "fid": 1.8882357376126038,
+   "IS": 271.3533020019531,
+   "precision": 0.7883999943733215,
+   "recall": 0.5827000141143799
+  }
+ },
+ "mmc_m4": {
+  "attract_21500_22900": 0.269965427775755,
+  "repel_21500_22900": 0.2585426130404709,
+  "repel_over_attract": 0.9576878608887194,
+  "round_cost_before": 0.4414933304317662,
+  "round_cost_after": 0.3229395941775687,
+  "round_cost_reduction": 0.2685289404898955,
+  "round_seconds": 547.6223499491805,
+  "training_hours": 38.62191948379194,
+  "seconds_per_update": 5.56155640566604
+ }
+}

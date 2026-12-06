@@ -1,0 +1,14 @@
+# created by setup.sh / the scripts (not part of the release)
+Priming/
+figures/
+baselines/drifting/
+baselines/W-Flow/
+baselines/venv/
+baselines/wvenv/
+baselines/wflow_hf/
+baselines/sdvae_ft_mse/
+baselines/hf_cache/
+baselines/samples/
+baselines/scores/
+baselines/req_gpu.txt
+__pycache__/

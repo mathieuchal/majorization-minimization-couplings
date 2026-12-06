@@ -1,0 +1,18 @@
+# Appendix "Attraction alone is mode-seeking", lambda = 0.03 (official FID 1.401 +- .019 / FDr5 11.210).
+# = b160_sinkhorn_pairing_lambda1-3.yaml with mm_weight 0.03, full 25k updates.
+# Run:  bash scripts/train_eval.sh b160_sinkhorn_pairing_lambda0.03
+# Research run name: b160_mm_w003 (research config: b160_fast_mm_w003.yaml). Copied into the Priming clone as
+# configs/posttrain/b160_sinkhorn_pairing_lambda0.03.yaml by setup.sh (the _base_ below is Priming's configs/posttrain/_base.yaml).
+# OmegaConf _base_ is one level deep, so the b160_fast / l160_fast overrides are repeated here.
+_base_: _base.yaml
+matching:
+  microbatch: 32
+  mae_bf16_channels_last: true
+  compile_encoders: true
+mm:
+  refresh_every: 250       # period N: 250 steps x 16 classes x 128 pairs = 512,000 positions (40% of the 1.28M rows)
+  chunk_size: 512          # per-class Hungarian blocks (~512 positions per class per period)
+  mm_weight: 0.03          # pairing term ~1/3 of the OT discrepancy (w=1/3 run was mode-seeking: recall -0.11)
+  bank_seed: 1234
+  feature_batch: 128
+  fetch_workers: 16

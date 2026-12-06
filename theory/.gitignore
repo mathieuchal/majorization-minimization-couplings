@@ -1,0 +1,6 @@
+# Outputs of re-running the experiments (the shipped results are in results/)
+/variance_floor/results_floorscale/
+/variance_floor/logs_floorscale/
+/stationarity_gap_mnist/results_mnist_adm/
+/admissibility_2d/results/
+/admissibility_2d/figures/

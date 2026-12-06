@@ -1,0 +1,29 @@
+# Table tab:imagenet, L-scale row "MMC, m=2" (official FID 1.101 / FDr5 7.333); Fig. fig:imagenet (lightest green).
+# Per-feature MMC with m = 2, post-trained from the released Priming-L-160 pretrained checkpoint. Note: rounds of 500
+# updates (refresh_every 500, chunk 640) so that a round consumes the same 1,024,000 target positions as m = 4.
+# Run:  bash scripts/train_eval.sh l160_mmc_m2
+# Research run name: l160_pairing_k2_fw (research config: l160_fast_pairing_k2_fw_lowmem.yaml). Copied into the Priming clone as
+# configs/posttrain/l160_mmc_m2.yaml by setup.sh (the _base_ below is Priming's configs/posttrain/_base.yaml).
+# OmegaConf _base_ is one level deep, so the b160_fast / l160_fast overrides are repeated here.
+_base_: _base.yaml
+model:
+  model: OST_L
+initialization:
+  checkpoint: checkpoints/pretraining/priming_l_160.pth
+matching:
+  microbatch: 32
+  mae_bf16_channels_last: true
+  compile_encoders: true
+mm:
+  loss: pairing
+  step_plan: featurewise   # per-feature exact plans inside each step group (joint E-step plan selects the group)
+  plan_workers: 16         # CPU threads per rank for the 2 x 97 x 2 per-step Hungarians (64 x 2 vs 128)
+  partners: 2              # each atom: 2 matched targets and 2 matched repulsion atoms
+  refresh_every: 500       # 500 updates x 16 classes x 64 atoms x 2 = 1,024,000 positions per period
+  early_refresh: 125       # periods of 125 updates (~128 atoms per class) ...
+  early_steps: 1000        # ... during the first 1000 updates
+  chunk_size: 640          # atoms per chunk (<= ~530 atoms / 1060 targets per class per period -> one exact plan per class)
+  bank_seed: 1234
+  feature_batch: 128
+  fetch_workers: 16
+  generator_chunk: 32      # two-phase update: regenerate x 32 atoms at a time with graph (memory, OST_L)

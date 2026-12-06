@@ -1,0 +1,1368 @@
+{
+ "weights": [
+  "0.0",
+  "0.75",
+  "1.0",
+  "1.25",
+  "1.5",
+  "2.0",
+  "2.5",
+  "4.0"
+ ],
+ "steps": [
+  800000,
+  900000,
+  1000000
+ ],
+ "runs": {
+  "antmaze-large": {
+   "1": {
+    "0": {
+     "scores": {
+      "0.0": 0.0,
+      "0.75": 87.99999999999999,
+      "1.0": 85.33333333333334,
+      "1.25": 82.0,
+      "1.5": 77.33333333333334,
+      "2.0": 69.99999999999999,
+      "2.5": 52.66666666666667,
+      "4.0": 6.666666666666667
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task1_seed00_bc74c585/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 1.3333333333333335,
+      "0.75": 76.66666666666666,
+      "1.0": 75.33333333333333,
+      "1.25": 75.33333333333333,
+      "1.5": 63.33333333333334,
+      "2.0": 51.33333333333333,
+      "2.5": 27.333333333333336,
+      "4.0": 7.333333333333333
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task1_seed01_bc74c585/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 2.0,
+      "0.75": 81.33333333333333,
+      "1.0": 77.33333333333334,
+      "1.25": 77.99999999999999,
+      "1.5": 71.33333333333334,
+      "2.0": 54.0,
+      "2.5": 37.99999999999999,
+      "4.0": 10.0
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task1_seed02_bc74c585/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 0.0,
+      "0.75": 68.66666666666667,
+      "1.0": 62.66666666666667,
+      "1.25": 57.333333333333336,
+      "1.5": 46.666666666666664,
+      "2.0": 27.333333333333336,
+      "2.5": 8.666666666666668,
+      "4.0": 0.6666666666666667
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task1_seed03_bc74c585/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 0.6666666666666667,
+      "0.75": 77.33333333333334,
+      "1.0": 82.66666666666667,
+      "1.25": 76.66666666666666,
+      "1.5": 72.00000000000001,
+      "2.0": 75.33333333333333,
+      "2.5": 67.33333333333333,
+      "4.0": 33.33333333333333
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task1_seed04_bc74c585/eval.csv"
+    }
+   },
+   "2": {
+    "0": {
+     "scores": {
+      "0.0": 3.3333333333333335,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task2_seed00_bc74c585/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 0.6666666666666667,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task2_seed01_bc74c585/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 1.3333333333333335,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task2_seed02_bc74c585/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 0.6666666666666667,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task2_seed03_bc74c585/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 0.6666666666666667,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task2_seed04_bc74c585/eval.csv"
+    }
+   },
+   "3": {
+    "0": {
+     "scores": {
+      "0.0": 9.333333333333334,
+      "0.75": 34.0,
+      "1.0": 23.333333333333332,
+      "1.25": 9.333333333333334,
+      "1.5": 1.3333333333333335,
+      "2.0": 0.0,
+      "2.5": 0.6666666666666667,
+      "4.0": 0.0
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task3_seed00_bc74c585/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 12.666666666666668,
+      "0.75": 31.333333333333336,
+      "1.0": 14.66666666666667,
+      "1.25": 1.3333333333333335,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task3_seed01_bc74c585/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 13.333333333333334,
+      "0.75": 23.333333333333336,
+      "1.0": 12.666666666666668,
+      "1.25": 2.0,
+      "1.5": 2.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task3_seed02_bc74c585/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 12.0,
+      "0.75": 38.66666666666667,
+      "1.0": 17.333333333333336,
+      "1.25": 5.333333333333334,
+      "1.5": 0.6666666666666667,
+      "2.0": 1.3333333333333335,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task3_seed03_bc74c585/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 16.666666666666664,
+      "0.75": 52.0,
+      "1.0": 28.000000000000004,
+      "1.25": 15.333333333333336,
+      "1.5": 4.0,
+      "2.0": 0.6666666666666667,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task3_seed04_bc74c585/eval.csv"
+    }
+   },
+   "4": {
+    "0": {
+     "scores": {
+      "0.0": 1.3333333333333335,
+      "0.75": 0.6666666666666667,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task4_seed00_bc74c585/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 3.3333333333333335,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task4_seed01_bc74c585/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 2.0,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task4_seed02_bc74c585/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 4.666666666666667,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task4_seed03_bc74c585/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 4.0,
+      "0.75": 0.6666666666666667,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task4_seed04_bc74c585/eval.csv"
+    }
+   },
+   "5": {
+    "0": {
+     "scores": {
+      "0.0": 3.3333333333333335,
+      "0.75": 62.66666666666668,
+      "1.0": 66.66666666666666,
+      "1.25": 45.33333333333333,
+      "1.5": 42.66666666666667,
+      "2.0": 29.333333333333332,
+      "2.5": 26.0,
+      "4.0": 11.333333333333332
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task5_seed00_bc74c585/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 5.333333333333334,
+      "0.75": 59.333333333333336,
+      "1.0": 45.333333333333336,
+      "1.25": 45.333333333333336,
+      "1.5": 31.33333333333333,
+      "2.0": 20.000000000000004,
+      "2.5": 10.666666666666668,
+      "4.0": 3.3333333333333335
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task5_seed01_bc74c585/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 0.6666666666666667,
+      "0.75": 66.66666666666666,
+      "1.0": 52.66666666666667,
+      "1.25": 54.66666666666667,
+      "1.5": 40.0,
+      "2.0": 25.333333333333336,
+      "2.5": 14.000000000000002,
+      "4.0": 5.333333333333334
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task5_seed02_bc74c585/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 2.666666666666667,
+      "0.75": 66.66666666666666,
+      "1.0": 57.333333333333336,
+      "1.25": 44.66666666666667,
+      "1.5": 28.666666666666668,
+      "2.0": 13.333333333333334,
+      "2.5": 8.666666666666668,
+      "4.0": 1.3333333333333335
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task5_seed03_bc74c585/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 4.0,
+      "0.75": 65.33333333333333,
+      "1.0": 54.0,
+      "1.25": 48.0,
+      "1.5": 34.0,
+      "2.0": 16.666666666666664,
+      "2.5": 10.666666666666668,
+      "4.0": 2.666666666666667
+     },
+     "path": "ag_S/antmaze-large/advantage-guidance/ag_ours_g0.99/ag_ours_g0.99_advantage_guidance_antmaze-large-navigate-task5_seed04_bc74c585/eval.csv"
+    }
+   }
+  },
+  "cube-single": {
+   "1": {
+    "0": {
+     "scores": {
+      "0.0": 12.000000000000002,
+      "0.75": 86.66666666666667,
+      "1.0": 72.66666666666666,
+      "1.25": 63.33333333333334,
+      "1.5": 58.66666666666668,
+      "2.0": 53.333333333333336,
+      "2.5": 52.0,
+      "4.0": 34.66666666666667
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task1_seed00_d39c17b1/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 8.666666666666668,
+      "0.75": 89.33333333333331,
+      "1.0": 78.66666666666666,
+      "1.25": 58.66666666666668,
+      "1.5": 60.0,
+      "2.0": 54.66666666666667,
+      "2.5": 44.0,
+      "4.0": 21.999999999999996
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task1_seed01_d39c17b1/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 12.0,
+      "0.75": 90.66666666666666,
+      "1.0": 83.33333333333334,
+      "1.25": 71.33333333333334,
+      "1.5": 55.333333333333336,
+      "2.0": 52.66666666666667,
+      "2.5": 48.666666666666664,
+      "4.0": 30.0
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task1_seed02_d39c17b1/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 14.000000000000002,
+      "0.75": 90.66666666666667,
+      "1.0": 77.99999999999999,
+      "1.25": 66.0,
+      "1.5": 54.0,
+      "2.0": 54.0,
+      "2.5": 44.66666666666667,
+      "4.0": 20.666666666666668
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task1_seed03_d39c17b1/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 7.333333333333333,
+      "0.75": 93.33333333333333,
+      "1.0": 90.0,
+      "1.25": 73.99999999999999,
+      "1.5": 64.0,
+      "2.0": 45.33333333333333,
+      "2.5": 36.66666666666667,
+      "4.0": 26.0
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task1_seed04_d39c17b1/eval.csv"
+    }
+   },
+   "2": {
+    "0": {
+     "scores": {
+      "0.0": 8.666666666666668,
+      "0.75": 89.99999999999999,
+      "1.0": 71.33333333333334,
+      "1.25": 51.33333333333333,
+      "1.5": 51.33333333333333,
+      "2.0": 44.0,
+      "2.5": 32.666666666666664,
+      "4.0": 14.000000000000002
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task2_seed00_d39c17b1/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 10.000000000000002,
+      "0.75": 88.0,
+      "1.0": 73.33333333333334,
+      "1.25": 51.33333333333333,
+      "1.5": 47.333333333333336,
+      "2.0": 43.333333333333336,
+      "2.5": 30.666666666666664,
+      "4.0": 23.333333333333332
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task2_seed01_d39c17b1/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 8.666666666666668,
+      "0.75": 94.66666666666667,
+      "1.0": 94.66666666666667,
+      "1.25": 80.66666666666666,
+      "1.5": 64.66666666666667,
+      "2.0": 54.66666666666667,
+      "2.5": 36.00000000000001,
+      "4.0": 22.0
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task2_seed02_d39c17b1/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 5.333333333333334,
+      "0.75": 86.0,
+      "1.0": 84.0,
+      "1.25": 69.99999999999999,
+      "1.5": 52.66666666666667,
+      "2.0": 45.333333333333336,
+      "2.5": 32.66666666666667,
+      "4.0": 14.666666666666666
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task2_seed03_d39c17b1/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 10.666666666666668,
+      "0.75": 96.0,
+      "1.0": 86.66666666666667,
+      "1.25": 71.33333333333333,
+      "1.5": 50.0,
+      "2.0": 41.333333333333336,
+      "2.5": 32.666666666666664,
+      "4.0": 19.333333333333332
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task2_seed04_d39c17b1/eval.csv"
+    }
+   },
+   "3": {
+    "0": {
+     "scores": {
+      "0.0": 10.0,
+      "0.75": 96.66666666666667,
+      "1.0": 89.33333333333334,
+      "1.25": 73.33333333333334,
+      "1.5": 77.33333333333334,
+      "2.0": 64.66666666666666,
+      "2.5": 55.333333333333336,
+      "4.0": 41.333333333333336
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task3_seed00_d39c17b1/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 13.999999999999998,
+      "0.75": 96.66666666666667,
+      "1.0": 86.66666666666667,
+      "1.25": 86.66666666666666,
+      "1.5": 74.66666666666667,
+      "2.0": 59.333333333333336,
+      "2.5": 58.66666666666666,
+      "4.0": 44.66666666666667
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task3_seed01_d39c17b1/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 14.666666666666666,
+      "0.75": 89.99999999999999,
+      "1.0": 84.0,
+      "1.25": 85.33333333333334,
+      "1.5": 71.33333333333333,
+      "2.0": 62.0,
+      "2.5": 45.33333333333333,
+      "4.0": 36.66666666666667
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task3_seed02_d39c17b1/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 14.000000000000002,
+      "0.75": 94.66666666666667,
+      "1.0": 88.66666666666666,
+      "1.25": 76.66666666666666,
+      "1.5": 66.66666666666666,
+      "2.0": 57.333333333333336,
+      "2.5": 42.0,
+      "4.0": 14.666666666666666
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task3_seed03_d39c17b1/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 12.666666666666668,
+      "0.75": 94.66666666666667,
+      "1.0": 82.66666666666667,
+      "1.25": 72.00000000000001,
+      "1.5": 60.66666666666666,
+      "2.0": 52.0,
+      "2.5": 44.66666666666667,
+      "4.0": 20.0
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task3_seed04_d39c17b1/eval.csv"
+    }
+   },
+   "4": {
+    "0": {
+     "scores": {
+      "0.0": 8.0,
+      "0.75": 83.33333333333334,
+      "1.0": 56.00000000000001,
+      "1.25": 56.00000000000001,
+      "1.5": 37.333333333333336,
+      "2.0": 32.666666666666664,
+      "2.5": 24.0,
+      "4.0": 8.666666666666668
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task4_seed00_d39c17b1/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 2.0,
+      "0.75": 79.33333333333333,
+      "1.0": 73.33333333333334,
+      "1.25": 71.33333333333333,
+      "1.5": 52.0,
+      "2.0": 40.0,
+      "2.5": 30.66666666666667,
+      "4.0": 6.666666666666667
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task4_seed01_d39c17b1/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 5.333333333333334,
+      "0.75": 84.66666666666667,
+      "1.0": 84.0,
+      "1.25": 71.99999999999999,
+      "1.5": 65.33333333333333,
+      "2.0": 48.0,
+      "2.5": 39.33333333333333,
+      "4.0": 14.000000000000002
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task4_seed02_d39c17b1/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 0.0,
+      "0.75": 88.66666666666667,
+      "1.0": 80.0,
+      "1.25": 73.33333333333334,
+      "1.5": 56.00000000000001,
+      "2.0": 38.00000000000001,
+      "2.5": 30.66666666666667,
+      "4.0": 14.666666666666666
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task4_seed03_d39c17b1/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 6.666666666666667,
+      "0.75": 87.33333333333334,
+      "1.0": 77.33333333333334,
+      "1.25": 70.66666666666667,
+      "1.5": 64.66666666666667,
+      "2.0": 40.0,
+      "2.5": 34.0,
+      "4.0": 6.0
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task4_seed04_d39c17b1/eval.csv"
+    }
+   },
+   "5": {
+    "0": {
+     "scores": {
+      "0.0": 4.0,
+      "0.75": 89.99999999999999,
+      "1.0": 77.33333333333334,
+      "1.25": 58.66666666666666,
+      "1.5": 44.0,
+      "2.0": 36.666666666666664,
+      "2.5": 16.666666666666664,
+      "4.0": 9.333333333333334
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task5_seed00_d39c17b1/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 1.3333333333333335,
+      "0.75": 81.33333333333333,
+      "1.0": 73.33333333333333,
+      "1.25": 59.333333333333336,
+      "1.5": 41.333333333333336,
+      "2.0": 34.66666666666667,
+      "2.5": 32.0,
+      "4.0": 10.0
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task5_seed01_d39c17b1/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 1.3333333333333335,
+      "0.75": 89.33333333333331,
+      "1.0": 87.99999999999999,
+      "1.25": 52.66666666666667,
+      "1.5": 52.0,
+      "2.0": 40.666666666666664,
+      "2.5": 30.66666666666667,
+      "4.0": 10.666666666666668
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task5_seed02_d39c17b1/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 3.3333333333333335,
+      "0.75": 66.66666666666666,
+      "1.0": 56.66666666666668,
+      "1.25": 47.333333333333336,
+      "1.5": 36.00000000000001,
+      "2.0": 26.666666666666668,
+      "2.5": 28.000000000000004,
+      "4.0": 12.0
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task5_seed03_d39c17b1/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 5.333333333333334,
+      "0.75": 94.0,
+      "1.0": 86.0,
+      "1.25": 69.33333333333334,
+      "1.5": 46.0,
+      "2.0": 32.0,
+      "2.5": 20.666666666666668,
+      "4.0": 5.333333333333334
+     },
+     "path": "ag_S/cube-single/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_cube-single-play-task5_seed04_d39c17b1/eval.csv"
+    }
+   }
+  },
+  "puzzle-3x3": {
+   "1": {
+    "0": {
+     "scores": {
+      "0.0": 5.333333333333334,
+      "0.75": 66.0,
+      "1.0": 79.33333333333333,
+      "1.25": 88.0,
+      "1.5": 88.66666666666667,
+      "2.0": 88.66666666666667,
+      "2.5": 84.0,
+      "4.0": 18.000000000000004
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task1_seed00_d39c17b1/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 3.3333333333333335,
+      "0.75": 56.66666666666668,
+      "1.0": 75.33333333333333,
+      "1.25": 77.99999999999999,
+      "1.5": 83.33333333333334,
+      "2.0": 78.66666666666666,
+      "2.5": 68.0,
+      "4.0": 18.666666666666668
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task1_seed01_d39c17b1/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 1.3333333333333335,
+      "0.75": 52.0,
+      "1.0": 58.666666666666664,
+      "1.25": 68.66666666666667,
+      "1.5": 77.33333333333334,
+      "2.0": 82.66666666666667,
+      "2.5": 79.33333333333333,
+      "4.0": 55.99999999999999
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task1_seed02_d39c17b1/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 6.0,
+      "0.75": 52.66666666666667,
+      "1.0": 58.00000000000001,
+      "1.25": 72.00000000000001,
+      "1.5": 67.33333333333333,
+      "2.0": 76.66666666666666,
+      "2.5": 84.0,
+      "4.0": 23.333333333333332
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task1_seed03_d39c17b1/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 4.0,
+      "0.75": 73.99999999999999,
+      "1.0": 90.66666666666666,
+      "1.25": 94.0,
+      "1.5": 92.66666666666666,
+      "2.0": 98.66666666666667,
+      "2.5": 88.66666666666667,
+      "4.0": 22.666666666666668
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task1_seed04_d39c17b1/eval.csv"
+    }
+   },
+   "2": {
+    "0": {
+     "scores": {
+      "0.0": 2.0,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task2_seed00_d39c17b1/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 4.0,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task2_seed01_d39c17b1/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 2.0,
+      "0.75": 0.6666666666666667,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task2_seed02_d39c17b1/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 1.3333333333333335,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task2_seed03_d39c17b1/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 1.3333333333333335,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task2_seed04_d39c17b1/eval.csv"
+    }
+   },
+   "3": {
+    "0": {
+     "scores": {
+      "0.0": 0.0,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task3_seed00_d39c17b1/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 0.0,
+      "0.75": 1.3333333333333335,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task3_seed01_d39c17b1/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 1.3333333333333335,
+      "0.75": 1.3333333333333335,
+      "1.0": 0.6666666666666667,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task3_seed02_d39c17b1/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 0.0,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task3_seed03_d39c17b1/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 1.3333333333333335,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task3_seed04_d39c17b1/eval.csv"
+    }
+   },
+   "4": {
+    "0": {
+     "scores": {
+      "0.0": 2.0,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task4_seed00_d39c17b1/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 0.0,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task4_seed01_d39c17b1/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 2.0,
+      "0.75": 0.0,
+      "1.0": 0.6666666666666667,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task4_seed02_d39c17b1/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 0.6666666666666667,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task4_seed03_d39c17b1/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 0.0,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task4_seed04_d39c17b1/eval.csv"
+    }
+   },
+   "5": {
+    "0": {
+     "scores": {
+      "0.0": 0.6666666666666667,
+      "0.75": 1.3333333333333335,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task5_seed00_d39c17b1/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 2.0,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task5_seed01_d39c17b1/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 0.6666666666666667,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task5_seed02_d39c17b1/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 2.0,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task5_seed03_d39c17b1/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 0.6666666666666667,
+      "0.75": 0.6666666666666667,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/puzzle-3x3/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_puzzle-3x3-play-task5_seed04_d39c17b1/eval.csv"
+    }
+   }
+  },
+  "scene": {
+   "1": {
+    "0": {
+     "scores": {
+      "0.0": 21.999999999999996,
+      "0.75": 99.33333333333333,
+      "1.0": 98.66666666666667,
+      "1.25": 100.0,
+      "1.5": 100.0,
+      "2.0": 94.66666666666667,
+      "2.5": 83.33333333333334,
+      "4.0": 48.00000000000001
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task1_seed00_d39c17b1/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 15.333333333333336,
+      "0.75": 100.0,
+      "1.0": 98.66666666666667,
+      "1.25": 98.66666666666667,
+      "1.5": 98.66666666666667,
+      "2.0": 97.33333333333333,
+      "2.5": 83.33333333333334,
+      "4.0": 51.33333333333333
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task1_seed01_d39c17b1/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 18.666666666666668,
+      "0.75": 100.0,
+      "1.0": 98.66666666666667,
+      "1.25": 98.0,
+      "1.5": 98.66666666666667,
+      "2.0": 87.99999999999999,
+      "2.5": 72.00000000000001,
+      "4.0": 17.333333333333336
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task1_seed02_d39c17b1/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 20.666666666666668,
+      "0.75": 100.0,
+      "1.0": 99.33333333333333,
+      "1.25": 100.0,
+      "1.5": 96.0,
+      "2.0": 86.0,
+      "2.5": 67.33333333333333,
+      "4.0": 10.666666666666668
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task1_seed03_d39c17b1/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 15.333333333333332,
+      "0.75": 95.33333333333333,
+      "1.0": 90.0,
+      "1.25": 77.99999999999999,
+      "1.5": 65.33333333333333,
+      "2.0": 39.333333333333336,
+      "2.5": 27.333333333333336,
+      "4.0": 8.666666666666668
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task1_seed04_d39c17b1/eval.csv"
+    }
+   },
+   "2": {
+    "0": {
+     "scores": {
+      "0.0": 0.6666666666666667,
+      "0.75": 98.66666666666667,
+      "1.0": 97.33333333333333,
+      "1.25": 98.0,
+      "1.5": 94.66666666666667,
+      "2.0": 92.0,
+      "2.5": 72.66666666666666,
+      "4.0": 18.666666666666668
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task2_seed00_d39c17b1/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 2.666666666666667,
+      "0.75": 97.33333333333333,
+      "1.0": 91.33333333333334,
+      "1.25": 89.33333333333331,
+      "1.5": 84.0,
+      "2.0": 69.99999999999999,
+      "2.5": 48.0,
+      "4.0": 2.0
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task2_seed01_d39c17b1/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 1.3333333333333335,
+      "0.75": 92.0,
+      "1.0": 93.33333333333333,
+      "1.25": 88.0,
+      "1.5": 76.00000000000001,
+      "2.0": 68.0,
+      "2.5": 34.66666666666667,
+      "4.0": 0.0
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task2_seed02_d39c17b1/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 4.0,
+      "0.75": 98.0,
+      "1.0": 98.66666666666667,
+      "1.25": 96.66666666666667,
+      "1.5": 92.0,
+      "2.0": 83.33333333333334,
+      "2.5": 82.66666666666667,
+      "4.0": 21.333333333333336
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task2_seed03_d39c17b1/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 2.0,
+      "0.75": 91.33333333333333,
+      "1.0": 80.0,
+      "1.25": 76.66666666666666,
+      "1.5": 71.33333333333333,
+      "2.0": 70.66666666666667,
+      "2.5": 57.333333333333336,
+      "4.0": 7.333333333333332
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task2_seed04_d39c17b1/eval.csv"
+    }
+   },
+   "3": {
+    "0": {
+     "scores": {
+      "0.0": 4.0,
+      "0.75": 77.33333333333334,
+      "1.0": 59.333333333333336,
+      "1.25": 32.0,
+      "1.5": 22.0,
+      "2.0": 6.666666666666667,
+      "2.5": 1.3333333333333335,
+      "4.0": 0.0
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task3_seed00_d39c17b1/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 0.6666666666666667,
+      "0.75": 75.99999999999999,
+      "1.0": 66.66666666666666,
+      "1.25": 64.66666666666666,
+      "1.5": 44.0,
+      "2.0": 29.333333333333332,
+      "2.5": 20.000000000000004,
+      "4.0": 2.0
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task3_seed01_d39c17b1/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 0.6666666666666667,
+      "0.75": 78.66666666666666,
+      "1.0": 72.00000000000001,
+      "1.25": 55.333333333333336,
+      "1.5": 51.33333333333333,
+      "2.0": 23.333333333333332,
+      "2.5": 14.666666666666666,
+      "4.0": 3.3333333333333335
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task3_seed02_d39c17b1/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 1.3333333333333335,
+      "0.75": 72.00000000000001,
+      "1.0": 60.66666666666667,
+      "1.25": 51.33333333333333,
+      "1.5": 42.0,
+      "2.0": 21.333333333333336,
+      "2.5": 14.000000000000002,
+      "4.0": 1.3333333333333335
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task3_seed03_d39c17b1/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 2.666666666666667,
+      "0.75": 64.0,
+      "1.0": 36.00000000000001,
+      "1.25": 21.333333333333336,
+      "1.5": 10.666666666666668,
+      "2.0": 4.666666666666667,
+      "2.5": 2.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task3_seed04_d39c17b1/eval.csv"
+    }
+   },
+   "4": {
+    "0": {
+     "scores": {
+      "0.0": 2.0,
+      "0.75": 4.666666666666666,
+      "1.0": 2.0,
+      "1.25": 0.6666666666666667,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task4_seed00_d39c17b1/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 4.666666666666667,
+      "0.75": 1.3333333333333335,
+      "1.0": 3.3333333333333335,
+      "1.25": 0.0,
+      "1.5": 1.3333333333333335,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task4_seed01_d39c17b1/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 2.0,
+      "0.75": 1.3333333333333335,
+      "1.0": 2.0,
+      "1.25": 1.3333333333333335,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task4_seed02_d39c17b1/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 0.0,
+      "0.75": 7.333333333333333,
+      "1.0": 1.3333333333333335,
+      "1.25": 0.6666666666666667,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task4_seed03_d39c17b1/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 1.3333333333333335,
+      "0.75": 4.666666666666666,
+      "1.0": 4.0,
+      "1.25": 2.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task4_seed04_d39c17b1/eval.csv"
+    }
+   },
+   "5": {
+    "0": {
+     "scores": {
+      "0.0": 0.0,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task5_seed00_d39c17b1/eval.csv"
+    },
+    "1": {
+     "scores": {
+      "0.0": 0.6666666666666667,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task5_seed01_d39c17b1/eval.csv"
+    },
+    "2": {
+     "scores": {
+      "0.0": 0.0,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task5_seed02_d39c17b1/eval.csv"
+    },
+    "3": {
+     "scores": {
+      "0.0": 0.6666666666666667,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task5_seed03_d39c17b1/eval.csv"
+    },
+    "4": {
+     "scores": {
+      "0.0": 0.0,
+      "0.75": 0.0,
+      "1.0": 0.0,
+      "1.25": 0.0,
+      "1.5": 0.0,
+      "2.0": 0.0,
+      "2.5": 0.0,
+      "4.0": 0.0
+     },
+     "path": "ag_S/scene/advantage-guidance/ag_ours_g0.995/ag_ours_g0.995_advantage_guidance_scene-play-task5_seed04_d39c17b1/eval.csv"
+    }
+   }
+  }
+ },
+ "partial": []
+}

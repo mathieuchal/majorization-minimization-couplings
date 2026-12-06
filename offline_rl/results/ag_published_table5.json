@@ -1,0 +1,73 @@
+{
+ "source": "Zhou & Levine, Reinforcement Learning via Advantage Guidance, arXiv:2610.19783, Table 5 (values as published; used for the rows \"AG, published\" of tab:rl-default / tab:rl-all and the FQL-in-C values quoted in App. \"Advantage guidance\")",
+ "protocol": "AG's own setting: sparse -1/0 reward, 5-step action chunks, IQL critic, 500k steps, guidance weight per dataset (cube/scene 1, puzzle 2.5), 10 seeds x 30 episodes, mean +- 95% CI",
+ "AG": {
+  "cube-single": [
+   96.7,
+   95.3,
+   98.3,
+   93.7,
+   90.7
+  ],
+  "cube-single_avg": 94.9,
+  "scene": [
+   99.7,
+   99.7,
+   38.0,
+   99.3,
+   93.3
+  ],
+  "scene_avg": 86.0,
+  "puzzle-3x3": [
+   98.7,
+   93.7,
+   69.3,
+   63.0,
+   72.0
+  ],
+  "puzzle-3x3_avg": 79.3,
+  "cube-double": [
+   7.0,
+   5.7,
+   2.0,
+   0.0,
+   24.7
+  ],
+  "cube-double_avg": 7.9
+ },
+ "FQL": {
+  "cube-single": [
+   96.3,
+   98.3,
+   98.3,
+   93.7,
+   91.7
+  ],
+  "cube-single_avg": 95.7,
+  "scene": [
+   97.7,
+   41.3,
+   68.3,
+   69.7,
+   21.7
+  ],
+  "scene_avg": 59.7,
+  "puzzle-3x3": [
+   98.7,
+   60.7,
+   23.3,
+   25.7,
+   23.0
+  ],
+  "puzzle-3x3_avg": 46.3,
+  "cube-double": [
+   12.7,
+   1.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  "cube-double_avg": 3.1
+ },
+ "antmaze": "not reported"
+}

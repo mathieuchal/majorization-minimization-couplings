@@ -1,0 +1,6 @@
+# created by setup.sh / the scripts (not part of the release)
+third_party/
+runs/
+data/
+figures/
+__pycache__/

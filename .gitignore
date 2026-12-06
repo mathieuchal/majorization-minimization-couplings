@@ -1,0 +1,29 @@
+# Generic ignores only. Each experiment folder has its own .gitignore for the run outputs, data and upstream
+# clones that its scripts create.
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Upstream clones created by the setup scripts
+third_party/
+
+# Binaries: checkpoints, arrays, datasets (never part of the release)
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.pkl
+*.h5
+*.arrow
+wandb/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

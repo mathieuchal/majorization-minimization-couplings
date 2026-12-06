@@ -1,0 +1,36 @@
+# Source of the appendix sample figures (fig:samples-a, fig:samples-b; "FID 1.03, FDr5 6.77": official 1.0345 / 6.774).
+# Not a row of tab:imagenet. = l160_mmc_m8.yaml with the shaped source (shaped_entry.py) and a round-start E-step on
+# CountSketch-compressed features (estep_sketch 32768; target sketches cached once, ~84 GB float16, built at the first
+# E-step; estep_check_chunks 2 checks the sketched plans against exact ones at the first E-step). M-step unchanged.
+# Run:  bash scripts/train_eval.sh l160_mmc_m8_shaped_lean
+# Research run name: l160_pairing_k8_fw_shaped_lean (research config: l160_fast_pairing_k8_fw_lean_lowmem.yaml). Copied into the Priming clone as
+# configs/posttrain/l160_mmc_m8_shaped_lean.yaml by setup.sh (the _base_ below is Priming's configs/posttrain/_base.yaml).
+# OmegaConf _base_ is one level deep, so the b160_fast / l160_fast overrides are repeated here.
+_base_: _base.yaml
+model:
+  model: OST_L
+initialization:
+  checkpoint: checkpoints/pretraining/priming_l_160.pth
+matching:
+  microbatch: 32
+  mae_bf16_channels_last: true
+  compile_encoders: true
+mm:
+  loss: pairing
+  step_plan: featurewise   # per-feature exact plans inside each step group (joint E-step plan selects the group)
+  pair_cost: centered      # memory only: same loss and gradient as direct, autograd keeps q - mean_j p_j, not k copies
+  plan_workers: 16         # CPU threads per rank for the 2 x 97 x 2 per-step Hungarians (64 x 8 vs 512)
+  partners: 8              # each atom: 8 matched targets and 8 matched repulsion atoms
+  refresh_every: 250       # 250 updates x 16 classes x 64 atoms x 8 = 2,048,000 positions per period
+  early_refresh: 125       # periods of 125 updates (~128 atoms per class) ...
+  early_steps: 1000        # ... during the first 1000 updates
+  chunk_size: 320          # atoms per chunk (>= ~260 atoms / 1040 targets per class per period -> one exact plan per class)
+  bank_seed: 1234
+  feature_batch: 128
+  fetch_workers: 16
+  generator_chunk: 32      # two-phase update: regenerate x 32 atoms at a time with graph (memory, OST_L)
+  estep_sketch: 32768
+  estep_sketch_cache: "data/estep_sketch/convnext_full_mae_d32768_s4321.npy"   # ~84 GB, built at the first E-step
+  estep_sketch_seed: 4321
+  estep_check_chunks: 2
+  estep_min_recovery: 0.9

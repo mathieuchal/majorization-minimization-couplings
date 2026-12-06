@@ -1,0 +1,107 @@
+# Output of the analysis scripts on the runs of the paper (python analysis/<script>.py).
+
+## collect_mmc_fql.py
+missing: none
+S mmc                20-task mean 87.9 over 20 tasks
+S mmc_ema            20-task mean 88.3 over 20 tasks
+S fql_published      20-task mean 64.5 over 20 tasks
+S fql_matched_gamma  20-task mean 81.9 over 20 tasks
+C mmc                20-task mean 68.2 over 20 tasks
+C mmc_ema            20-task mean 70.0 over 20 tasks
+
+## collect_ag.py
+ag_S: 100 complete runs, partial: none
+ag_C: 100 complete runs, partial: none
+ag_chunks_default_reward: 20 complete runs, partial: none
+ag_own_setting: 2 complete runs, partial: none
+AG in its own protocol, puzzle task 4, w = 2.5 (published weight), seeds ['0', '1']: 49.4 (published: 63.0 +- 8.4 over 10 seeds)
+
+## collect_ablations.py
+tab:rl-default row                                 cube-single          scene                puzzle-3x3           antmaze-large        mean
+tuning seeds (0-1)                                  96.0+- 1.9 /  93.3   92.3+- 0.5 /  96.0   98.7+- 0.0 / 100.0   95.0+- 2.4 /  94.3   95.5 /  95.9
+cosine lr, no re-centring (2-4)                     96.0+- 2.7 /  95.6   89.1+- 5.8 /  91.8   99.6+- 0.4 /  99.1   92.7+- 1.3 /  93.6   94.3 /  95.0
+same, BC-flow proposal (2-4)                        90.4+- 4.0 /  88.0   95.3+- 5.2 /  98.0   99.8+- 0.4 /  99.8   94.2+- 4.0 /  95.8   94.9 /  95.4
+Persistent MMC, matched gamma (2-4; antmaze 0-4)    94.0+- 0.7           90.2+- 7.3           84.4+-21.9           95.6+- 0.9           91.1
+Persistent MMC, gamma 0.99 (0-4)                    92.5+- 2.5           74.7+- 4.8           35.1+- 6.1           95.6+- 0.9           74.5
+  (Persistent MMC, antmaze, seeds 2-4 only:  95.1+- 0.8)
+App. "Re-centered proposal":
+  scene task 3, tuning seeds, cosine lr, no re-centring    82.0+- 7.5 /  82.0
+  scene task 3, tuning seeds, cosine lr, re-centred        91.0+- 8.0 /  91.7
+  scene task 2, seeds 2-4, cosine lr, no re-centring       89.1+- 5.8 /  91.8
+  scene task 2, seeds 2-4, setting-S recipe                96.4+- 1.0 /  93.1
+  scene task 3, seeds 2-4, cosine lr, no re-centring       59.3+-21.8 /  56.2
+  scene task 3, seeds 2-4, setting-S recipe                84.2+- 5.3 /  79.8
+
+## rl_best_setting.py
+reported setting per dataset: {'MMC': {'cube-single': 'S', 'scene': 'C', 'puzzle-3x3': 'C', 'antmaze-large': 'S'}, 'AG': {'cube-single': 'C', 'scene': 'C', 'puzzle-3x3': 'C', 'antmaze-large': 'S'}}
+MMC      reported 
+   cube-si  94.4   96.0*  94.9   89.8   86.9  |  92.4
+   scene   100.0   99.1*  64.4   80.0   55.3  |  79.8
+   puzzle- 100.0  100.0  100.0   99.8* 100.0  | 100.0
+   antmaze  89.3*  77.3   96.9   86.7   93.1  |  88.7 
+   all 20: 90.2 +- 1.5   default tasks: 96.1  [96.0+-2.7 99.1+-1.0 99.8+-0.4 89.3+-2.4]
+MMC      S        
+   cube-si  94.4   96.0*  94.9   89.8   86.9  |  92.4
+   scene    98.0   96.4*  84.2   77.3    0.2  |  71.2
+   puzzle-  99.8   99.8   99.3   99.6*  98.0  |  99.3
+   antmaze  89.3*  77.3   96.9   86.7   93.1  |  88.7 
+   all 20: 87.9 +- 0.4   default tasks: 95.3  [96.0+-2.7 96.4+-1.0 99.6+-0.4 89.3+-2.4]
+MMC      C        
+   cube-si  74.7   75.3*  82.2   81.6   80.0  |  78.8
+   scene   100.0   99.1*  64.4   80.0   55.3  |  79.8
+   puzzle- 100.0  100.0  100.0   99.8* 100.0  | 100.0
+   antmaze  16.9*   0.0   54.2    0.0    0.0  |  14.2 
+   all 20: 68.2 +- 1.1   default tasks: 72.8  [75.3+-2.3 99.1+-1.0 99.8+-0.4 16.9+-10.2]
+MMC_ema  reported 
+   cube-si  95.8   95.6*  96.0   84.7   87.6  |  91.9
+   scene    99.8   99.8*  70.9   86.9   66.9  |  84.8
+   puzzle- 100.0  100.0  100.0   99.6* 100.0  |  99.9
+   antmaze  95.8*  83.1   97.8   90.9   91.1  |  91.7 
+   all 20: 92.1 +- 2.3   default tasks: 97.7  [95.6+-3.0 99.8+-0.4 99.6+-0.8 95.8+-2.3]
+MMC_ema  S        
+   cube-si  95.8   95.6*  96.0   84.7   87.6  |  91.9
+   scene    98.0   93.1*  79.8   80.7    0.0  |  70.3
+   puzzle- 100.0   99.1   98.4   99.1*  98.7  |  99.1
+   antmaze  95.8*  83.1   97.8   90.9   91.1  |  91.7 
+   all 20: 88.3 +- 0.8   default tasks: 95.9  [95.6+-3.0 93.1+-5.3 99.1+-0.8 95.8+-2.3]
+MMC_ema  C        
+   cube-si  80.7   75.1*  84.0   81.6   82.7  |  80.8
+   scene    99.8   99.8*  70.9   86.9   66.9  |  84.8
+   puzzle- 100.0  100.0  100.0   99.6* 100.0  |  99.9
+   antmaze  22.4*   0.0   50.4    0.0    0.0  |  14.6 
+   all 20: 70.0 +- 0.8   default tasks: 74.2  [75.1+-5.0 99.8+-0.4 99.6+-0.8 22.4+-17.1]
+FQL      S        
+   cube-si  90.2   95.3*  96.7   90.7   85.3  |  91.6
+   scene   100.0   93.6*  94.7   74.9    0.2  |  72.7
+   puzzle-  99.3   88.7   76.9   76.9*  80.7  |  84.5
+   antmaze  77.6*  58.9   94.4   82.4   80.9  |  78.8 
+   all 20: 81.9 +- 1.1   default tasks: 85.8  [95.3+-0.7 93.6+-5.4 76.9+-4.3 77.6+-10.8]
+FQL_pub  S        
+   cube-si  93.3   94.7*  95.3   89.1   85.8  |  91.6
+   scene    99.8   82.2*  96.0   10.9    0.0  |  57.8
+   puzzle-  93.3   12.9   10.9   13.8*  16.9  |  29.6
+   antmaze  77.6*  58.9   94.4   82.4   80.9  |  78.8 
+   all 20: 64.5 +- 1.3   default tasks: 67.1  [94.7+-2.7 82.2+-8.4 13.8+-4.3 77.6+-10.8]
+AG       reported 
+   cube-si  96.7   99.2*  98.9   96.0   91.9  |  96.5
+   scene   100.0   98.0*  73.7   99.2   97.7  |  93.7
+   puzzle- 100.0   98.4   93.9   91.3*  95.5  |  95.8
+   antmaze  76.7*   0.0   19.2    0.0   55.2  |  30.2 
+   all 20: 79.1 +- 1.0   default tasks: 91.3  [99.2+-0.7 98.0+-1.1 91.3+-5.0 76.7+-8.8]
+AG       S        
+   cube-si  80.5   82.0*  86.3   74.1   76.3  |  79.8
+   scene    97.1   92.1*  58.9    2.5    0.0  |  50.1
+   puzzle-  80.8    0.0    0.0    0.0*   0.0  |  16.2
+   antmaze  76.7*   0.0   19.2    0.0   55.2  |  30.2 
+   all 20: 44.1 +- 1.3   default tasks: 62.7  [82.0+-9.7 92.1+-7.4 0.0+-0.0 76.7+-8.8]
+AG       C        
+   cube-si  96.7   99.2*  98.9   96.0   91.9  |  96.5
+   scene   100.0   98.0*  73.7   99.2   97.7  |  93.7
+   puzzle- 100.0   98.4   93.9   91.3*  95.5  |  95.8
+   antmaze  52.7*   0.0   27.6    3.1   22.5  |  21.2 
+   all 20: 76.8 +- 0.9   default tasks: 85.3  [99.2+-0.7 98.0+-1.1 91.3+-5.0 52.7+-5.9]
+AG, best of the 8 guidance weights per task (reported): 96.7 99.2 98.9 96.7 93.9 100.0 99.7 80.7 99.9 97.7 100.0 98.7 95.3 93.6 95.5 78.4 1.3 35.9 3.1 64.1 -> all 20: 81.5 {'cube-single': 97.1, 'scene': 95.6, 'puzzle-3x3': 96.6, 'antmaze-large': 36.6}
+AG, best of the 8 guidance weights per task (S): 90.1 90.9 94.5 84.7 84.3 98.9 95.5 73.6 3.9 0.3 85.1 2.1 0.5 0.9 1.2 78.4 1.3 35.9 3.1 64.1 -> all 20: 49.5 {'cube-single': 88.9, 'scene': 54.4, 'puzzle-3x3': 18.0, 'antmaze-large': 36.6}
+AG, best of the 8 guidance weights per task (C): 96.7 99.2 98.9 96.7 93.9 100.0 99.7 80.7 99.9 97.7 100.0 98.7 95.3 93.6 95.5 52.7 0.0 34.8 3.2 29.1 -> all 20: 78.3 {'cube-single': 97.1, 'scene': 95.6, 'puzzle-3x3': 96.6, 'antmaze-large': 23.9}
+AG S, puzzle tasks 2-5, best guidance weight per task: {2: 2.1, 3: 0.5, 4: 0.9, 5: 1.2}
+AG, chunks + default reward (seeds 0-1), best guidance weight per task: {'puzzle-3x3 t2': 9.0, 'puzzle-3x3 t3': 3.3, 'puzzle-3x3 t4': 3.0, 'puzzle-3x3 t5': 4.3, 'scene t4': 10.3, 'scene t5': 0.7}

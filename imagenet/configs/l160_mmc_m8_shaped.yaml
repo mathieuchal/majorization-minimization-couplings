@@ -1,0 +1,34 @@
+# Table tab:imagenet, L-scale row "MMC, m=8, shaped source" (official FID 1.028 / FDr5 6.722); Fig. fig:imagenet
+# (darkest green); intro (1.028).
+# = l160_mmc_m8.yaml with the shaped source (run through shaped_entry.py) and mm.estep_plan = random: NO round-start
+# matching. Each round's targets and repulsion atoms are dealt to the atoms at random (no generator, encoder or
+# Hungarian pass); every update still solves its 2 x 97 per-feature exact plans (64 atoms x 512 partners per class
+# and side) at the current outputs.
+# Run:  bash scripts/train_eval.sh l160_mmc_m8_shaped
+# Research run name: l160_pairing_k8_fw_shaped_noround (research config: l160_fast_pairing_k8_fw_noround_lowmem.yaml). Copied into the Priming clone as
+# configs/posttrain/l160_mmc_m8_shaped.yaml by setup.sh (the _base_ below is Priming's configs/posttrain/_base.yaml).
+# OmegaConf _base_ is one level deep, so the b160_fast / l160_fast overrides are repeated here.
+_base_: _base.yaml
+model:
+  model: OST_L
+initialization:
+  checkpoint: checkpoints/pretraining/priming_l_160.pth
+matching:
+  microbatch: 32
+  mae_bf16_channels_last: true
+  compile_encoders: true
+mm:
+  loss: pairing
+  step_plan: featurewise   # per-feature exact plans inside each step group (the random round only deals the group)
+  pair_cost: centered      # memory only: same loss and gradient as direct, autograd keeps q - mean_j p_j, not k copies
+  plan_workers: 16         # CPU threads per rank for the 2 x 97 x 2 per-step Hungarians (64 x 8 vs 512)
+  partners: 8              # each atom: 8 targets and 8 repulsion atoms (dealt at random)
+  refresh_every: 250       # rounds: bookkeeping only (each position used once per round), no matching
+  early_refresh: 125
+  early_steps: 1000
+  chunk_size: 320
+  bank_seed: 1234
+  feature_batch: 128
+  fetch_workers: 16
+  generator_chunk: 32      # two-phase update: regenerate x 32 atoms at a time with graph (memory, OST_L)
+  estep_plan: random

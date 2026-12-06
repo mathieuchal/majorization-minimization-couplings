@@ -1,0 +1,295 @@
+{
+ "note": "Rows of tab:rl-default not produced by rl_best_setting.py, and the re-centring numbers of App. \"Re-centered proposal\".\n\nSame score as collect_mmc_fql.py (mean success of the 800k / 900k / 1M evaluations; online actor, moving-average actor\nafter the slash; mean +- std over seeds, ddof 1). Default tasks: cube / scene task 2, puzzle task 4, antmaze task 1.\n  tuning seeds                 configs/mmc_S.sh, seeds 0-1\n  cosine lr, no re-centring    seeds 2-4; cube and puzzle: configs/mmc_S.sh (same recipe), scene and antmaze:\n                               configs/mmc_S_cosine_no_recentring.sh\n  same, BC-flow proposal       configs/mmc_S_bcflow_proposal.sh, seeds 2-4\n  Persistent MMC, gamma 0.99   configs/persistent_mmc.sh, seeds 0-4\n  Persistent MMC, matched      configs/persistent_mmc.sh, seeds 2-4 at gamma 0.995; antmaze (gamma 0.99 is the matched\n                               discount there): the gamma-0.99 runs, seeds 0-4 as in the paper's table (seeds 2-4 alone\n                               are printed as well)\n  re-centring, scene           task 3 on the tuning seeds without / with re-centring (cosine lr), and tasks 2 / 3 on\n                               the evaluation seeds before (cosine, no re-centring) / after (setting-S recipe)\nWrites results/mmc_ablations.json (seed -> score per cell). Usage: python analysis/collect_ablations.py [--runs] [--out]\n",
+ "rows": {
+  "tuning seeds (0-1)": {
+   "cube-single": {
+    "online": {
+     "0": 94.66666666666667,
+     "1": 97.33333333333333
+    },
+    "ema": {
+     "0": 92.66666666666667,
+     "1": 94.0
+    }
+   },
+   "scene": {
+    "online": {
+     "0": 92.0,
+     "1": 92.66666666666667
+    },
+    "ema": {
+     "0": 93.33333333333333,
+     "1": 98.66666666666667
+    }
+   },
+   "puzzle-3x3": {
+    "online": {
+     "0": 98.66666666666667,
+     "1": 98.66666666666667
+    },
+    "ema": {
+     "0": 100.0,
+     "1": 100.0
+    }
+   },
+   "antmaze-large": {
+    "online": {
+     "0": 96.66666666666667,
+     "1": 93.33333333333333
+    },
+    "ema": {
+     "0": 96.0,
+     "1": 92.66666666666667
+    }
+   }
+  },
+  "cosine lr, no re-centring (2-4)": {
+   "cube-single": {
+    "online": {
+     "2": 98.66666666666667,
+     "3": 96.0,
+     "4": 93.33333333333333
+    },
+    "ema": {
+     "2": 98.66666666666667,
+     "3": 92.66666666666667,
+     "4": 95.33333333333333
+    }
+   },
+   "scene": {
+    "online": {
+     "2": 82.66666666666667,
+     "3": 94.0,
+     "4": 90.66666666666667
+    },
+    "ema": {
+     "2": 90.0,
+     "3": 95.33333333333333,
+     "4": 90.0
+    }
+   },
+   "puzzle-3x3": {
+    "online": {
+     "2": 99.33333333333333,
+     "3": 100.0,
+     "4": 99.33333333333333
+    },
+    "ema": {
+     "2": 98.66666666666667,
+     "3": 98.66666666666667,
+     "4": 100.0
+    }
+   },
+   "antmaze-large": {
+    "online": {
+     "2": 91.33333333333333,
+     "3": 92.66666666666667,
+     "4": 94.0
+    },
+    "ema": {
+     "2": 93.33333333333333,
+     "3": 94.0,
+     "4": 93.33333333333333
+    }
+   }
+  },
+  "same, BC-flow proposal (2-4)": {
+   "cube-single": {
+    "online": {
+     "2": 90.0,
+     "3": 86.66666666666667,
+     "4": 94.66666666666667
+    },
+    "ema": {
+     "2": 90.66666666666667,
+     "3": 84.0,
+     "4": 89.33333333333333
+    }
+   },
+   "scene": {
+    "online": {
+     "2": 89.33333333333333,
+     "3": 98.66666666666667,
+     "4": 98.0
+    },
+    "ema": {
+     "2": 95.33333333333333,
+     "3": 99.33333333333333,
+     "4": 99.33333333333333
+    }
+   },
+   "puzzle-3x3": {
+    "online": {
+     "2": 100.0,
+     "3": 100.0,
+     "4": 99.33333333333333
+    },
+    "ema": {
+     "2": 99.33333333333333,
+     "3": 100.0,
+     "4": 100.0
+    }
+   },
+   "antmaze-large": {
+    "online": {
+     "2": 90.0,
+     "3": 98.0,
+     "4": 94.66666666666667
+    },
+    "ema": {
+     "2": 95.33333333333333,
+     "3": 98.0,
+     "4": 94.0
+    }
+   }
+  },
+  "Persistent MMC, matched gamma (2-4; antmaze 0-4)": {
+   "cube-single": {
+    "online": {
+     "2": 93.33333333333333,
+     "3": 94.66666666666667,
+     "4": 94.0
+    },
+    "ema": {}
+   },
+   "scene": {
+    "online": {
+     "2": 92.66666666666667,
+     "3": 82.0,
+     "4": 96.0
+    },
+    "ema": {}
+   },
+   "puzzle-3x3": {
+    "online": {
+     "2": 59.333333333333336,
+     "3": 99.33333333333333,
+     "4": 94.66666666666667
+    },
+    "ema": {}
+   },
+   "antmaze-large": {
+    "online": {
+     "0": 96.66666666666667,
+     "1": 96.0,
+     "2": 94.66666666666667,
+     "3": 96.0,
+     "4": 94.66666666666667
+    },
+    "ema": {}
+   }
+  },
+  "Persistent MMC, gamma 0.99 (0-4)": {
+   "cube-single": {
+    "online": {
+     "0": 94.0,
+     "1": 95.33333333333333,
+     "2": 88.66666666666667,
+     "3": 92.0,
+     "4": 92.66666666666667
+    },
+    "ema": {}
+   },
+   "scene": {
+    "online": {
+     "0": 78.66666666666667,
+     "1": 76.0,
+     "2": 67.33333333333333,
+     "3": 78.66666666666667,
+     "4": 72.66666666666667
+    },
+    "ema": {}
+   },
+   "puzzle-3x3": {
+    "online": {
+     "0": 43.333333333333336,
+     "1": 38.666666666666664,
+     "2": 29.333333333333332,
+     "3": 34.666666666666664,
+     "4": 29.333333333333332
+    },
+    "ema": {}
+   },
+   "antmaze-large": {
+    "online": {
+     "0": 96.66666666666667,
+     "1": 96.0,
+     "2": 94.66666666666667,
+     "3": 96.0,
+     "4": 94.66666666666667
+    },
+    "ema": {}
+   }
+  }
+ },
+ "recentring": {
+  "scene task 3, tuning seeds, cosine lr, no re-centring": {
+   "online": {
+    "0": 87.33333333333333,
+    "1": 76.66666666666667
+   },
+   "ema": {
+    "0": 85.33333333333333,
+    "1": 78.66666666666667
+   }
+  },
+  "scene task 3, tuning seeds, cosine lr, re-centred": {
+   "online": {
+    "0": 96.66666666666667,
+    "1": 85.33333333333333
+   },
+   "ema": {
+    "0": 92.66666666666667,
+    "1": 90.66666666666667
+   }
+  },
+  "scene task 2, seeds 2-4, cosine lr, no re-centring": {
+   "online": {
+    "2": 82.66666666666667,
+    "3": 94.0,
+    "4": 90.66666666666667
+   },
+   "ema": {
+    "2": 90.0,
+    "3": 95.33333333333333,
+    "4": 90.0
+   }
+  },
+  "scene task 2, seeds 2-4, setting-S recipe": {
+   "online": {
+    "2": 97.33333333333333,
+    "3": 95.33333333333333,
+    "4": 96.66666666666667
+   },
+   "ema": {
+    "2": 92.66666666666667,
+    "3": 88.0,
+    "4": 98.66666666666667
+   }
+  },
+  "scene task 3, seeds 2-4, cosine lr, no re-centring": {
+   "online": {
+    "2": 54.0,
+    "3": 83.33333333333333,
+    "4": 40.666666666666664
+   },
+   "ema": {
+    "2": 43.333333333333336,
+    "3": 82.66666666666667,
+    "4": 42.666666666666664
+   }
+  },
+  "scene task 3, seeds 2-4, setting-S recipe": {
+   "online": {
+    "2": 84.66666666666667,
+    "3": 78.66666666666667,
+    "4": 89.33333333333333
+   },
+   "ema": {
+    "2": 82.66666666666667,
+    "3": 72.66666666666667,
+    "4": 84.0
+   }
+  }
+ }
+}
