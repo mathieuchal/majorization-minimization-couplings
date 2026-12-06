@@ -1,5 +1,14 @@
 # Generative Couplings via Majorization–Minimization
 
+![Overview of MMC and ImageNet samples](assets/fig1.png)
+
+*Left:* one Majorize–Minimize step in the space of couplings. The current model $T_{\theta^k}$ defines a cost
+$L(\theta^k,\cdot)$ that majorizes the concave learnability functional $F$ and is tight at the current coupling
+$\pi^k$. Minimizing it over the admissible couplings $\Pi(\mu_0,\mu_1)$ transports the outputs of the model, which
+leave mass between the modes (red), onto the data $\mu_1$; the next model $T_{\theta^{k+1}}$ is regressed on the
+resulting coupling $\pi^{k+1}$ (green). *Right:* selected samples of a one-step (1 NFE) class-conditional
+ImageNet 256×256 generator (L-scale), post-trained with MMC.
+
 Code for the paper **Generative Couplings via Majorization–Minimization** (Mathieu Chalvidal, Eric Vanden-Eijnden,
 2026; arXiv link to be added).
 
